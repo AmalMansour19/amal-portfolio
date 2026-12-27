@@ -87,8 +87,8 @@ function Services() {
                     }
                     description={
                         isArabic
-                            ? "خدمات تطوير واجهات الويب لإنشاء تجارب رقمية عصرية ومتجاوبة."
-                            : "Frontend services focused on creating modern, responsive and user-friendly web experiences."
+                            ? "مساعدة عملية في تطوير الويب، من الواجهات المتجاوبة إلى ربط APIs وخصائص الخلفية."
+                            : "Practical web development support, from responsive interfaces to API integration and backend features."
                     }
                     number="04"
                 />
@@ -126,7 +126,7 @@ function Services() {
 
                             <div className="relative mt-6 flex items-center justify-between border-t border-[#AAB7C8]/10 pt-4">
                                 <span className="text-[10px] font-medium uppercase tracking-[0.16em] text-[#9AA8BA]/60">
-                                    {isArabic ? "متاحة للمشاريع" : "Available for projects"}
+                                    {isArabic ? "متاحة للتعاون" : "Available for collaboration"}
                                 </span>
 
                                 <a
