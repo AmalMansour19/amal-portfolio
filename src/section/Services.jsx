@@ -5,7 +5,7 @@ import { useLanguage } from "../context/LanguageContext";
 const services = [
     {
         number: "01",
-        title: { en: "React Development", ar: "تطوير تطبيقات الويب" },
+        title: { en: "React Development", ar: "تطوير واجهات React" },
         description: {
             en: "Reusable React components and organized interfaces tailored to your project.",
             ar: "مكونات React قابلة لإعادة الاستخدام وواجهات منظمة تناسب احتياجات مشروعك.",
@@ -32,28 +32,28 @@ const services = [
     },
     {
         number: "04",
-        title: { en: "E-Commerce Interfaces", ar: "واجهات المتاجر الإلكترونية" },
+        title: { en: "Full-Stack Features", ar: "خصائص Full-Stack" },
         description: {
-            en: "Storefronts with product listings, details, cart and wishlist interfaces.",
-            ar: "واجهات متاجر تشمل عرض المنتجات وتفاصيلها والسلة والمفضلة.",
+            en: "Connecting user-facing features with backend logic, authentication and data.",
+            ar: "ربط خصائص واجهة المستخدم بمنطق الخلفية وتسجيل الدخول والبيانات.",
         },
         icon: "◇",
     },
     {
         number: "05",
-        title: { en: "API Integration", ar: "ربط واجهات API" },
+        title: { en: "Backend API Development", ar: "تطوير Backend APIs" },
         description: {
-            en: "Integrating REST APIs to display dynamic data in React applications.",
-            ar: "ربط REST APIs لعرض البيانات وتحديثها داخل تطبيقات React.",
+            en: "Building and connecting REST endpoints for application features and data flows.",
+            ar: "إنشاء وربط REST APIs لدعم خصائص التطبيق وتدفق البيانات.",
         },
         icon: "{ }",
     },
     {
         number: "06",
-        title: { en: "Frontend Improvements", ar: "تحسين الواجهات" },
+        title: { en: "Database Integration", ar: "ربط قواعد البيانات" },
         description: {
-            en: "Fixing interface issues, improving responsiveness and refining existing pages.",
-            ar: "إصلاح مشكلات الواجهات وتحسين التجاوب وتطوير الصفحات الحالية.",
+            en: "Working with MongoDB and Mongoose to persist and organize application data.",
+            ar: "التعامل مع MongoDB وMongoose لحفظ بيانات التطبيق وتنظيمها.",
         },
         icon: "↗",
     },
