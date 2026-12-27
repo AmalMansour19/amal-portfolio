@@ -12,13 +12,14 @@ export default function Navbar() {
         { label: t.nav.about, href: "#about" },
         { label: t.nav.skills, href: "#skills" },
         { label: t.nav.education, href: "#education" },
+        { label: t.nav.experience, href: "#certifications" },
         { label: t.nav.contact, href: "#contact" },
     ];
 
     const closeMenu = () => setMenuOpen(false);
 
     return (
-        <header className="fixed inset-x-0 top-0 z-50 border-b border-[#D5B895]/10 bg-[#171411]/95 text-[#F4EBDD] shadow-lg shadow-black/10 backdrop-blur-xl">
+        <header className="fixed inset-x-0 top-0 z-50 border-b border-[#AAB7C8]/10 bg-[#07111F]/95 text-[#F5F7FB] backdrop-blur-xl">
             <nav
                 className="mx-auto flex h-[68px] max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8"
                 aria-label="Main navigation"
@@ -27,9 +28,9 @@ export default function Navbar() {
                 <a
                     href="#home"
                     onClick={closeMenu}
-                    className="shrink-0 text-xl font-bold tracking-wide text-[#D5B895] sm:text-2xl"
+                    className="shrink-0 text-xl font-bold tracking-wide text-[#AAB7C8] sm:text-2xl"
                 >
-                    AMAL<span className="text-[#D96535]">.</span>
+                    AMAL<span className="text-[#FF873F]">.</span>
                 </a>
 
                 {/* Desktop links */}
@@ -38,7 +39,7 @@ export default function Navbar() {
                         <a
                             key={link.href}
                             href={link.href}
-                            className="whitespace-nowrap text-sm text-[#B6A99A] transition-colors duration-200 hover:text-[#E47746]"
+                            className="whitespace-nowrap text-sm text-[#9AA8BA] transition-colors duration-200 hover:text-[#FF9B5E]"
                         >
                             {link.label}
                         </a>
@@ -56,14 +57,14 @@ export default function Navbar() {
                         aria-label={
                             language === "en" ? "Switch to Arabic" : "Switch to English"
                         }
-                        className="rounded-full border border-[#D5B895]/30 px-3 py-2 text-xs font-semibold transition hover:border-[#D96535] hover:text-[#E47746] sm:text-sm"
+                        className="rounded-full border border-[#AAB7C8]/30 px-3 py-2 text-xs font-semibold transition hover:border-[#FF873F] hover:text-[#FF9B5E] sm:text-sm"
                     >
                         {t.nav.language}
                     </button>
 
                     <a
                         href="#contact"
-                        className="hidden rounded-full bg-[#D96535] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#E47746] sm:inline-flex"
+                        className="hidden rounded-full bg-[#FF873F] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#FF9B5E] sm:inline-flex"
                     >
                         {t.nav.talk}
                     </a>
@@ -75,7 +76,7 @@ export default function Navbar() {
                         aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
                         aria-expanded={menuOpen}
                         aria-controls="mobile-navigation"
-                        className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#D5B895]/20 text-[#F4EBDD] transition hover:border-[#D96535] lg:hidden"
+                        className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#AAB7C8]/20 text-[#F5F7FB] transition hover:border-[#FF873F] lg:hidden"
                     >
                         {menuOpen ? (
                             <svg
@@ -106,7 +107,7 @@ export default function Navbar() {
             {menuOpen && (
                 <div
                     id="mobile-navigation"
-                    className="border-t border-[#D5B895]/10 bg-[#171411] px-4 pb-5 pt-3 lg:hidden"
+                    className="border-t border-[#AAB7C8]/10 bg-[#07111F] px-4 pb-5 pt-3 lg:hidden"
                 >
                     <div className="mx-auto flex max-w-7xl flex-col gap-1">
                         {links.map((link) => (
@@ -114,7 +115,7 @@ export default function Navbar() {
                                 key={link.href}
                                 href={link.href}
                                 onClick={closeMenu}
-                                className="rounded-xl px-4 py-3 text-sm text-[#B6A99A] transition hover:bg-[#D5B895]/10 hover:text-[#E47746]"
+                                className="rounded-xl px-4 py-3 text-sm text-[#9AA8BA] transition hover:bg-[#AAB7C8]/10 hover:text-[#FF9B5E]"
                             >
                                 {link.label}
                             </a>
@@ -123,7 +124,7 @@ export default function Navbar() {
                         <a
                             href="#contact"
                             onClick={closeMenu}
-                            className="mt-2 rounded-xl bg-[#D96535] px-4 py-3 text-center text-sm font-semibold text-white transition hover:bg-[#E47746]"
+                            className="mt-2 rounded-xl bg-[#FF873F] px-4 py-3 text-center text-sm font-semibold text-white transition hover:bg-[#FF9B5E]"
                         >
                             {t.nav.talk}
                         </a>
