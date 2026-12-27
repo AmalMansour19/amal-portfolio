@@ -42,3 +42,23 @@ body {
 
 :root { color-scheme: dark; }
 body { color: #F5F7FB; }
+
+
+::selection {
+  background: #FF873F;
+  color: #07111F;
+}
+
+::-moz-selection {
+  background: #FF873F;
+  color: #07111F;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}

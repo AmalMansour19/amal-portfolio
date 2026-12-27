@@ -1,136 +1,225 @@
 
+import { useState } from "react";
 import SectionHeading from "../Components/SectionHeading";
 import { useLanguage } from "../context/LanguageContext";
 
 import eventoraImage from "../assets/eventora.png";
-import store from "../assets/store.png";
+import storeImage from "../assets/store.png";
 import dashboardImage from "../assets/dashboard.png";
-import tastecraft from "../assets/tastecraft.png";
-import househaven from "../assets/househaven.png";
-import shop from "../assets/shop.png";
+import tastecraftImage from "../assets/tastecraft.png";
+import househavenImage from "../assets/househaven.png";
+import shopImage from "../assets/shop.png";
 
-const projects = [
-{ title:"WASLA", category:{en:"Collaborative Graduation Project",ar:"مشروع تخرج جماعي"}, description:{en:"A tourism platform connecting travelers with local guides. Contributed to the React app, role-based navigation, admin experience and destination flows.",ar:"منصة سياحية تربط المسافرين بالمرشدين المحليين. ساهمت في تطبيق React والتنقل حسب الأدوار وتجربة الإدارة والوجهات."}, tech:["React","Vite","Tailwind CSS","React Router","Context API"], number:"01", image:househaven, github:"https://github.com/AmalMansour19/WASLA" },
-{ title:"Eventora", category:{en:"Event Discovery Platform",ar:"منصة اكتشاف الفعاليات"}, description:{en:"A React app for discovering events, with search, filters, pagination, event details, favorites and protected user flows.",ar:"تطبيق React لاكتشاف الفعاليات، مع البحث والتصفية وتفاصيل الأحداث والمفضلة ومسارات المستخدم المحمية."}, tech:["React","React Router","Axios","Tailwind CSS","REST APIs"], number:"02", image:eventoraImage, live:"https://eventora-event-platform.vercel.app/", github:"https://github.com/AmalMansour19/eventora-event-platform" },
-{ title:"Admin Dashboard", category:{en:"Team-Based Frontend Project",ar:"مشروع واجهات ضمن فريق"}, description:{en:"Contributed product management, add/edit flows, top products and recent orders, integrating REST API data.",ar:"ساهمت في إدارة المنتجات وإضافتها وتعديلها وأقسام المنتجات الأعلى والطلبات الأخيرة مع ربط REST API."}, tech:["React","Tailwind CSS","React Router","REST APIs"], number:"03", image:dashboardImage, live:"https://m2-dashboard-psi.vercel.app/", github:"https://github.com/AmalMansour19/Dashboard" },
-{ title:"E-Commerce Store", category:{en:"Frontend Application",ar:"تطبيق واجهة متجر إلكتروني"}, description:{en:"A responsive React storefront focused on reusable components and a straightforward product-browsing experience.",ar:"واجهة متجر إلكتروني متجاوبة باستخدام React ومكونات قابلة لإعادة الاستخدام وتجربة تصفح واضحة."}, tech:["React","JavaScript","Vite"], number:"04", image:store, live:"https://ecommerce-store-tawny-eight.vercel.app/", github:"https://github.com/AmalMansour19/Ecommerce-Store" },
-{ title:"E-Commerce Backend API", category:{en:"Collaborative Backend Project",ar:"مشروع Backend تدريبي جماعي"}, description:{en:"Contributed to an API with JWT authentication, role-based authorization, products, carts, wishlists, orders, OTP flows and image uploads.",ar:"ساهمت في API يتضمن JWT والصلاحيات حسب الدور والمنتجات والسلة والمفضلة والطلبات وOTP ورفع الصور."}, tech:["Node.js","Express.js","MongoDB","Mongoose","JWT","Stripe"], number:"05", image:shop, github:"https://github.com/AmalMansour19/e-commerce-backend" },
-{ title:"FIXFLOW", category:{en:"Individual Graduation Project · In Progress",ar:"مشروع تخرج فردي · قيد التطوير"}, description:{en:"A maintenance management system in development, planned with role-based access for admins, managers, technicians and employees.",ar:"نظام لإدارة الصيانة قيد التطوير، مع صلاحيات للمسؤولين ومديري الصيانة والفنيين والموظفين."}, tech:["React","TypeScript","Node.js","Express.js","MongoDB"], number:"06", image:tastecraft }
+const filters = [
+    { id: "all", en: "All", ar: "الكل" },
+    { id: "frontend", en: "Frontend", ar: "فرونت إند" },
+    { id: "backend", en: "Backend", ar: "باك إند" },
+    { id: "fullstack", en: "Full Stack", ar: "Full Stack" },
 ];
+
+const projectGroups = [
+    {
+        id: "frontend",
+        title: { en: "Frontend", ar: "Frontend" },
+        projects: [
+            {
+                title: "Eventora",
+                tech: "React · React Router · Axios",
+                image: eventoraImage,
+                live: "https://eventora-event-platform.vercel.app/",
+                github: "https://github.com/AmalMansour19/eventora-event-platform",
+            },
+            {
+                title: "E-Commerce Store",
+                tech: "React · JavaScript · Vite",
+                image: storeImage,
+                live: "https://ecommerce-store-tawny-eight.vercel.app/",
+                github: "https://github.com/AmalMansour19/Ecommerce-Store",
+            },
+            {
+                title: "Admin Dashboard",
+                tech: "React · Tailwind · REST APIs",
+                image: dashboardImage,
+                live: "https://m2-dashboard-psi.vercel.app/",
+                github: "https://github.com/AmalMansour19/Dashboard",
+            },
+            {
+                title: "TasteCraft",
+                tech: "JavaScript · HTML · Tailwind",
+                image: tastecraftImage,
+                live: "https://amalmansour19.github.io/TasteCraft/",
+            },
+            {
+                title: "House Heaven",
+                tech: "React · Bootstrap · Framer Motion",
+                image: househavenImage,
+                live: "https://amalmansour19.github.io/project3/",
+            },
+            {
+                title: "Store",
+                tech: "HTML · CSS",
+                image: shopImage,
+                live: "https://amalmansour19.github.io/project2/",
+            },
+        ],
+    },
+    {
+        id: "backend",
+        title: { en: "Backend", ar: "Backend" },
+        projects: [
+            {
+                title: "E-Commerce Backend API",
+                tech: "Node.js · Express · MongoDB · JWT",
+                label: "API",
+                github: "https://github.com/AmalMansour19/e-commerce-backend",
+            },
+        ],
+    },
+    {
+        id: "fullstack",
+        title: { en: "Full Stack", ar: "Full Stack" },
+        projects: [
+            {
+                title: "WASLA",
+                tech: "React · Vite · Tailwind CSS",
+                label: "W",
+                live: "https://wasla-tourism-platform.vercel.app/",
+                github: "https://github.com/AmalMansour19/WASLA",
+            },
+            {
+                title: "FIXFLOW",
+                tech: "React · TypeScript · Node.js · MongoDB",
+                label: "F",
+                status: { en: "In Progress", ar: "قيد التطوير" },
+            },
+        ],
+    },
+];
+
+function ProjectCard({ project, isArabic }) {
+    return (
+        <article className="group w-[260px] shrink-0 snap-start overflow-hidden rounded-xl border border-white/10 bg-[#0D1C30] transition-all duration-300 hover:-translate-y-1 hover:border-[#FF873F]/50 sm:w-[280px] lg:w-auto">
+            <div className="aspect-[16/10] overflow-hidden bg-[#14253B]">
+                {project.image ? (
+                    <img
+                        src={project.image}
+                        alt={project.title}
+                        loading="lazy"
+                        className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                    />
+                ) : (
+                    <div className="flex h-full items-center justify-center bg-gradient-to-br from-[#14253B] to-[#07111F]">
+                        <span className="font-mono text-5xl font-bold text-[#FF873F]/80">
+                            {project.label}
+                        </span>
+                    </div>
+                )}
+            </div>
+
+            <div className="p-4">
+                <h4 className="text-base font-semibold text-[#F5F7FB]">
+                    {project.title}
+                </h4>
+
+                <p className="mt-2 text-xs text-[#9AA8BA]">
+                    {project.tech}
+                </p>
+
+                <div className="mt-4 flex items-center gap-4 border-t border-white/10 pt-3">
+                    {project.live && (
+                        <a
+                            href={project.live}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-xs font-medium text-[#F5F7FB] transition hover:text-[#FF873F]"
+                        >
+                            {isArabic ? "معاينة المشروع ↗" : "Live Demo ↗"}
+                        </a>
+                    )}
+
+                    {project.github && (
+                        <a
+                            href={project.github}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-xs font-medium text-[#AAB7C8] transition hover:text-[#FF873F]"
+                        >
+                            GitHub ↗
+                        </a>
+                    )}
+
+                    {project.status && (
+                        <span className="text-xs text-[#FF873F]">
+                            {project.status[isArabic ? "ar" : "en"]}
+                        </span>
+                    )}
+
+                    
+                </div>
+            </div>
+        </article>
+    );
+}
 
 function Projects() {
     const { isArabic } = useLanguage();
-    const language = isArabic ? "ar" : "en";
+    const [activeFilter, setActiveFilter] = useState("all");
+
+    const visibleGroups =
+        activeFilter === "all"
+            ? projectGroups
+            : projectGroups.filter((group) => group.id === activeFilter);
 
     return (
         <section
             id="work"
             dir={isArabic ? "rtl" : "ltr"}
-            className="relative isolate overflow-hidden bg-[#07111F] px-5 py-24 text-[#F5F7FB] sm:px-8 lg:px-10 lg:py-32"
+            className="overflow-hidden bg-[#07111F] px-5 py-8 text-[#F5F7FB] sm:px-5 lg:px-8 lg:py-10"
         >
-            {/* Ambient glow */}
-            <div
-                aria-hidden="true"
-                className="pointer-events-none absolute -left-40 top-1/4 -z-10 h-96 w-96 rounded-full bg-[#FF873F]/10 blur-[130px]"
-            />
-            <div
-                aria-hidden="true"
-                className="pointer-events-none absolute -right-40 bottom-0 -z-10 h-96 w-96 rounded-full bg-[#AAB7C8]/[0.06] blur-[140px]"
-            />
-
             <div className="mx-auto max-w-7xl">
-                {/* Heading */}
-                <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
-                    <SectionHeading
-                        eyebrow={isArabic ? "أعمال مختارة" : "SELECTED WORK"}
-                        title={isArabic ? "مشاريع نفذتها" : "Web applications I've built"}
-                        description={
-                            isArabic
-                                ? "مشاريع متنوعة بين الواجهات الأمامية وتطوير الخلفية وتطبيقات الويب المتكاملة."
-                                : "Work across frontend applications, backend APIs and full-stack product development."
-                        }
-                        number="02"
-                    />
+                <SectionHeading
+                    title={isArabic ? "المشاريع" : "Projects"}
+                />
 
-                    <a
-                        href="#contact"
-                        className="mb-12 inline-flex w-fit items-center gap-2 rounded-full border border-[#FF873F]/30 px-4 py-2.5 text-xs font-medium text-[#AAB7C8] transition duration-300 hover:border-[#FF873F]/70 hover:bg-[#FF873F]/10 hover:text-[#F5F7FB] md:mb-16"
-                    >
-                        {isArabic ? "لديك مشروع؟ تواصل معي" : "Let's work together"}
-                        <span aria-hidden="true">{isArabic ? "←" : "→"}</span>
-                    </a>
+                <div className="flex flex-wrap gap-2">
+                    {filters.map((filter) => {
+                        const isActive = activeFilter === filter.id;
+
+                        return (
+                            <button
+                                key={filter.id}
+                                onClick={() => setActiveFilter(filter.id)}
+                                className={`rounded-full border px-5 py-2 text-xs font-medium transition-all duration-300 ${isActive
+                                        ? "border-[#FF873F] bg-[#FF873F] text-[#07111F]"
+                                        : "border-white/10 text-[#AAB7C8] hover:border-[#FF873F]/50 hover:text-white"
+                                    }`}
+                            >
+                                {isArabic ? filter.ar : filter.en}
+                            </button>
+                        );
+                    })}
                 </div>
 
-                {/* Projects grid */}
-                <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
-                    {projects.map((project) => (
-                        <article
-                            key={project.number}
-                            className="group relative min-w-0 rounded-2xl border border-[#AAB7C8]/10 bg-[#0D1C30]/80 p-2.5 transition-all duration-300 hover:-translate-y-1 hover:border-[#FF873F]/45 hover:bg-[#14253B] hover:shadow-[0_12px_45px_rgba(217,101,53,0.10)]"
-                        >
-                            {/* Image */}
-                            <a
-                                href={project.live || project.github || "#work"}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                aria-label={`${isArabic ? "عرض مشروع" : "View project"} ${project.title}`}
-                                className="relative block overflow-hidden rounded-xl bg-[#07111F]"
-                            >
-                                <div className="aspect-[16/10] overflow-hidden">
-                                    <img
-                                        src={project.image}
-                                        alt={`${project.title} ${isArabic ? "معاينة المشروع" : "project preview"}`}
-                                        loading="lazy"
-                                        className="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
-                                    />
-                                </div>
-
-                                {/* Image overlays */}
-                                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#07111F]/60 via-transparent to-transparent opacity-80" />
-                                <div className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-hover:shadow-[inset_0_0_35px_rgba(217,101,53,0.16)]" />
-
-                                <span className="absolute start-3 top-3 rounded-full border border-white/15 bg-[#07111F]/75 px-2.5 py-1 font-mono text-[10px] text-[#F5F7FB] backdrop-blur-md">
-                                    {project.number}
-                                </span>
-
-                                <span className="absolute bottom-3 end-3 flex h-8 w-8 items-center justify-center rounded-full border border-[#F5F7FB]/20 bg-[#07111F]/75 text-sm text-[#F5F7FB] backdrop-blur-md transition-all duration-300 group-hover:border-[#FF873F] group-hover:bg-[#FF873F] group-hover:text-[#07111F]">
-                                    {isArabic ? "↖" : "↗"}
-                                </span>
-                            </a>
-
-                            {/* Content */}
-                            <div className="px-3 pb-3 pt-4">
-                                <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#FF873F]">
-                                    {project.category[language]}
-                                </p>
-
-                                <h3 className="mt-2 break-words text-lg font-semibold tracking-tight text-[#F5F7FB] transition-colors duration-300 group-hover:text-[#AAB7C8]">
-                                    {project.title}
+                <div className="mt-5 space-y-7">
+                    {visibleGroups.map((group) => (
+                        <div key={group.id}>
+                            {activeFilter === "all" && (
+                                <h3 className="mb-3 text-base font-semibold text-[#F5F7FB]">
+                                    {group.title[isArabic ? "ar" : "en"]}
+                                    <span className="ms-1 text-[#FF873F]">.</span>
                                 </h3>
+                            )}
 
-                                <p className="mt-2 text-xs leading-6 text-[#9AA8BA]">
-                                    {project.description[language]}
-                                </p>
-
-                                {/* Technologies */}
-                                <div className="mt-4 flex flex-wrap gap-1.5">
-                                    {project.tech.map((tech) => (
-                                        <span
-                                            key={tech}
-                                            className="rounded-md border border-[#AAB7C8]/10 bg-[#F5F7FB]/[0.025] px-2 py-1 text-[10px] text-[#AAB7C8]/90 transition-colors group-hover:border-[#FF873F]/20"
-                                        >
-                                            {tech}
-                                        </span>
-                                    ))}
-                                </div>
-
-                                <div className="mt-4 flex flex-wrap items-center gap-4 border-t border-[#AAB7C8]/10 pt-3">
-                                    {project.live && <a href={project.live} target="_blank" rel="noopener noreferrer" className="text-xs font-medium text-[#F5F7FB] hover:text-[#FF873F]">{isArabic ? "معاينة الموقع" : "Live Demo"} ↗</a>}
-                                    {project.github && <a href={project.github} target="_blank" rel="noopener noreferrer" className="text-xs font-medium text-[#AAB7C8] hover:text-[#FF873F]">GitHub ↗</a>}
-                                    {!project.live && !project.github && <span className="text-xs text-[#AAB7C8]">{isArabic ? "قيد التطوير" : "In progress"}</span>}
-                                </div>
+                            <div className="flex snap-x snap-mandatory gap-3 overflow-x-auto overflow-y-hidden pb-3 scrollbar-hide lg:grid lg:grid-cols-3 lg:gap-4 lg:overflow-visible lg:pb-0">
+                                {group.projects.map((project) => (
+                                    <ProjectCard
+                                        key={project.title}
+                                        project={project}
+                                        isArabic={isArabic}
+                                    />
+                                ))}
                             </div>
-                        </article>
+                        </div>
                     ))}
                 </div>
             </div>
