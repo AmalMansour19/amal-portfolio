@@ -1,4 +1,3 @@
-
 export const en = {
     nav: {
         home: "Home",
@@ -13,16 +12,13 @@ export const en = {
 
     hero: {
         eyebrow: "HELLO, I'M AMAL MANSOUR",
-        role: "React Front-End Developer",
-        titleStart: "I build",
-        titleHighlight: "meaningful digital",
-        titleEnd: "experiences.",
+        titleStart: "Frontend",
+        titleHighlight: "Developer",
+        titleEnd: "with React.js",
         description:
-            "I create modern, responsive web interfaces that combine thoughtful design with smooth user experiences.",
-        primary: "Explore My Work",
-        secondary: "Let's Connect",
-        availability: "Open to freelance opportunities",
-        scroll: "SCROLL TO EXPLORE",
+            "I build responsive web interfaces with React and JavaScript, and I'm expanding my skills in backend development.",
+        primary: "View Projects",
+        secondary: "Contact Me",
     },
 
     projects: {
