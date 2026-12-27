@@ -26,16 +26,16 @@ function Projects() {
         <section
             id="work"
             dir={isArabic ? "rtl" : "ltr"}
-            className="relative isolate overflow-hidden bg-[#171411] px-5 py-24 text-[#F4EBDD] sm:px-8 lg:px-10 lg:py-32"
+            className="relative isolate overflow-hidden bg-[#07111F] px-5 py-24 text-[#F5F7FB] sm:px-8 lg:px-10 lg:py-32"
         >
             {/* Ambient glow */}
             <div
                 aria-hidden="true"
-                className="pointer-events-none absolute -left-40 top-1/4 -z-10 h-96 w-96 rounded-full bg-[#D96535]/10 blur-[130px]"
+                className="pointer-events-none absolute -left-40 top-1/4 -z-10 h-96 w-96 rounded-full bg-[#FF873F]/10 blur-[130px]"
             />
             <div
                 aria-hidden="true"
-                className="pointer-events-none absolute -right-40 bottom-0 -z-10 h-96 w-96 rounded-full bg-[#D5B895]/[0.06] blur-[140px]"
+                className="pointer-events-none absolute -right-40 bottom-0 -z-10 h-96 w-96 rounded-full bg-[#AAB7C8]/[0.06] blur-[140px]"
             />
 
             <div className="mx-auto max-w-7xl">
@@ -43,18 +43,18 @@ function Projects() {
                 <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
                     <SectionHeading
                         eyebrow={isArabic ? "أعمال مختارة" : "SELECTED WORK"}
-                        title={isArabic ? "مشاريع نفذتها" : "Things I've built"}
+                        title={isArabic ? "مشاريع نفذتها" : "Web applications I've built"}
                         description={
                             isArabic
-                                ? "مجموعة من المشاريع التي تعكس مهاراتي في تطوير الواجهات وتصميم تجارب استخدام واضحة."
-                                : "A selection of projects showcasing my approach to frontend development and thoughtful user experiences."
+                                ? "مشاريع متنوعة بين الواجهات الأمامية وتطوير الخلفية وتطبيقات الويب المتكاملة."
+                                : "Work across frontend applications, backend APIs and full-stack product development."
                         }
                         number="02"
                     />
 
                     <a
                         href="#contact"
-                        className="mb-12 inline-flex w-fit items-center gap-2 rounded-full border border-[#D96535]/30 px-4 py-2.5 text-xs font-medium text-[#D5B895] transition duration-300 hover:border-[#D96535]/70 hover:bg-[#D96535]/10 hover:text-[#F4EBDD] md:mb-16"
+                        className="mb-12 inline-flex w-fit items-center gap-2 rounded-full border border-[#FF873F]/30 px-4 py-2.5 text-xs font-medium text-[#AAB7C8] transition duration-300 hover:border-[#FF873F]/70 hover:bg-[#FF873F]/10 hover:text-[#F5F7FB] md:mb-16"
                     >
                         {isArabic ? "لديك مشروع؟ تواصل معي" : "Let's work together"}
                         <span aria-hidden="true">{isArabic ? "←" : "→"}</span>
@@ -66,7 +66,7 @@ function Projects() {
                     {projects.map((project) => (
                         <article
                             key={project.number}
-                            className="group relative min-w-0 rounded-2xl border border-[#D5B895]/10 bg-[#211D18]/80 p-2.5 transition-all duration-300 hover:-translate-y-1 hover:border-[#D96535]/45 hover:bg-[#29231C] hover:shadow-[0_12px_45px_rgba(217,101,53,0.10)]"
+                            className="group relative min-w-0 rounded-2xl border border-[#AAB7C8]/10 bg-[#0D1C30]/80 p-2.5 transition-all duration-300 hover:-translate-y-1 hover:border-[#FF873F]/45 hover:bg-[#14253B] hover:shadow-[0_12px_45px_rgba(217,101,53,0.10)]"
                         >
                             {/* Image */}
                             <a
@@ -74,7 +74,7 @@ function Projects() {
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 aria-label={`${isArabic ? "عرض مشروع" : "View project"} ${project.title}`}
-                                className="relative block overflow-hidden rounded-xl bg-[#171411]"
+                                className="relative block overflow-hidden rounded-xl bg-[#07111F]"
                             >
                                 <div className="aspect-[16/10] overflow-hidden">
                                     <img
@@ -86,29 +86,29 @@ function Projects() {
                                 </div>
 
                                 {/* Image overlays */}
-                                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#171411]/60 via-transparent to-transparent opacity-80" />
+                                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#07111F]/60 via-transparent to-transparent opacity-80" />
                                 <div className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-hover:shadow-[inset_0_0_35px_rgba(217,101,53,0.16)]" />
 
-                                <span className="absolute start-3 top-3 rounded-full border border-white/15 bg-[#171411]/75 px-2.5 py-1 font-mono text-[10px] text-[#F4EBDD] backdrop-blur-md">
+                                <span className="absolute start-3 top-3 rounded-full border border-white/15 bg-[#07111F]/75 px-2.5 py-1 font-mono text-[10px] text-[#F5F7FB] backdrop-blur-md">
                                     {project.number}
                                 </span>
 
-                                <span className="absolute bottom-3 end-3 flex h-8 w-8 items-center justify-center rounded-full border border-[#F4EBDD]/20 bg-[#171411]/75 text-sm text-[#F4EBDD] backdrop-blur-md transition-all duration-300 group-hover:border-[#D96535] group-hover:bg-[#D96535] group-hover:text-[#171411]">
+                                <span className="absolute bottom-3 end-3 flex h-8 w-8 items-center justify-center rounded-full border border-[#F5F7FB]/20 bg-[#07111F]/75 text-sm text-[#F5F7FB] backdrop-blur-md transition-all duration-300 group-hover:border-[#FF873F] group-hover:bg-[#FF873F] group-hover:text-[#07111F]">
                                     {isArabic ? "↖" : "↗"}
                                 </span>
                             </a>
 
                             {/* Content */}
                             <div className="px-3 pb-3 pt-4">
-                                <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#D96535]">
+                                <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#FF873F]">
                                     {project.category[language]}
                                 </p>
 
-                                <h3 className="mt-2 break-words text-lg font-semibold tracking-tight text-[#F4EBDD] transition-colors duration-300 group-hover:text-[#D5B895]">
+                                <h3 className="mt-2 break-words text-lg font-semibold tracking-tight text-[#F5F7FB] transition-colors duration-300 group-hover:text-[#AAB7C8]">
                                     {project.title}
                                 </h3>
 
-                                <p className="mt-2 text-xs leading-6 text-[#B6A99A]">
+                                <p className="mt-2 text-xs leading-6 text-[#9AA8BA]">
                                     {project.description[language]}
                                 </p>
 
@@ -117,23 +117,17 @@ function Projects() {
                                     {project.tech.map((tech) => (
                                         <span
                                             key={tech}
-                                            className="rounded-md border border-[#D5B895]/10 bg-[#F4EBDD]/[0.025] px-2 py-1 text-[10px] text-[#D5B895]/90 transition-colors group-hover:border-[#D96535]/20"
+                                            className="rounded-md border border-[#AAB7C8]/10 bg-[#F5F7FB]/[0.025] px-2 py-1 text-[10px] text-[#AAB7C8]/90 transition-colors group-hover:border-[#FF873F]/20"
                                         >
                                             {tech}
                                         </span>
                                     ))}
                                 </div>
 
-                                <div className="mt-4 border-t border-[#D5B895]/10 pt-3">
-                                    <a
-                                        href={project.live}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="inline-flex items-center gap-2 text-xs font-medium text-[#F4EBDD] transition-colors hover:text-[#D96535]"
-                                    >
-                                        {isArabic ? "عرض المشروع" : "View live project"}
-                                        <span aria-hidden="true">{isArabic ? "←" : "→"}</span>
-                                    </a>
+                                <div className="mt-4 flex flex-wrap items-center gap-4 border-t border-[#AAB7C8]/10 pt-3">
+                                    {project.live && <a href={project.live} target="_blank" rel="noopener noreferrer" className="text-xs font-medium text-[#F5F7FB] hover:text-[#FF873F]">{isArabic ? "معاينة الموقع" : "Live Demo"} ↗</a>}
+                                    {project.github && <a href={project.github} target="_blank" rel="noopener noreferrer" className="text-xs font-medium text-[#AAB7C8] hover:text-[#FF873F]">GitHub ↗</a>}
+                                    {!project.live && !project.github && <span className="text-xs text-[#AAB7C8]">{isArabic ? "قيد التطوير" : "In progress"}</span>}
                                 </div>
                             </div>
                         </article>
