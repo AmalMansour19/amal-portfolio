@@ -1,4 +1,3 @@
-
 export const ar = {
     nav: {
         home: "الرئيسية",
@@ -13,16 +12,13 @@ export const ar = {
 
     hero: {
         eyebrow: "أهلًا، أنا أمل منصور",
-        role: "مطوّرة واجهات أمامية باستخدام React",
-        titleStart: "أحوّل الأفكار إلى",
-        titleHighlight: "تجارب رقمية",
-        titleEnd: "مميزة.",
+        titleStart: "مطوّرة",
+        titleHighlight: "واجهات أمامية",
+        titleEnd: "باستخدام React",
         description:
-            "أصمم وأطوّر واجهات ويب عصرية ومتجاوبة تجمع بين التصميم المدروس وتجربة الاستخدام السلسة.",
-        primary: "استعرض مشاريعي",
+            "أبني واجهات ويب متجاوبة باستخدام React وJavaScript، وأعمل حاليًا على تطوير مهاراتي في الـBackend.",
+        primary: "مشاريعي",
         secondary: "تواصل معي",
-        availability: "متاحة لفرص العمل الحر",
-        scroll: "اكتشف المزيد",
     },
 
     projects: {
