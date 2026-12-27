@@ -13,10 +13,10 @@ export const ar = {
     hero: {
         eyebrow: "أهلًا، أنا أمل منصور",
         titleStart: "مطوّرة",
-        titleHighlight: "واجهات أمامية",
-        titleEnd: "باستخدام React",
+        titleHighlight: "Full-Stack",
+        titleEnd: "Web Developer",
         description:
-            "أبني واجهات ويب متجاوبة باستخدام React وJavaScript، وأعمل حاليًا على تطوير مهاراتي في الـBackend.",
+            "أطوّر تطبيقات ويب باستخدام React وJavaScript وNode.js وMongoDB، مع الاهتمام بواجهة واضحة ووظائف عملية.",
         primary: "مشاريعي",
         secondary: "تواصل معي",
     },
@@ -24,59 +24,23 @@ export const ar = {
     projects: {
         label: "أعمالي",
         title: "مشاريع مختارة",
-        description:
-            "مجموعة من مشاريعي التي تعكس اهتمامي ببناء تجارب ويب عملية ومتجاوبة.",
+        description: "مجموعة من مشاريعي التي تعكس اهتمامي ببناء تجارب ويب عملية ومتجاوبة.",
         live: "معاينة الموقع",
         code: "الكود المصدري",
         items: [
-            {
-                name: "Eventora",
-                description:
-                    "منصة لاكتشاف الفعاليات وتصفح الأحداث والتعرّف على تفاصيلها.",
-                tech: ["React", "React Router", "Axios", "Tailwind CSS"],
-                image: "eventora",
-                live: "https://eventora-event-platform-k5om.vercel.app/",
-            },
-            {
-                name: "VELŌRA",
-                description:
-                    "واجهة متجر إلكتروني عصرية بتصميم منظم وتجربة تصفح متجاوبة.",
-                tech: ["React", "Tailwind CSS", "Context API"],
-                image: "velora",
-                live: "https://amalmansour19.github.io/EcommerceShop/",
-            },
-            {
-                name: "Koda Store Dashboard",
-                description:
-                    "واجهة لوحة تحكم لعرض بيانات المتجر ومعلوماته بصورة منظمة.",
-                tech: ["React", "Tailwind CSS", "Charts"],
-                image: "dashboard",
-                live: "https://koda-store-dashboard.vercel.app/login",
-            },
-            {
-                name: "TasteCraft",
-                description:
-                    "تجربة لتصفح وصفات الطعام بطريقة بسيطة ومنظمة.",
-                tech: ["JavaScript", "HTML", "Tailwind CSS"],
-                image: "tastecraft",
-                live: "https://amalmansour19.github.io/TasteCraft/",
-            },
+            { name: "Eventora", description: "منصة لاكتشاف الفعاليات وتصفح الأحداث والتعرّف على تفاصيلها.", tech: ["React", "React Router", "Axios", "Tailwind CSS"], image: "eventora", live: "https://eventora-event-platform-k5om.vercel.app/" },
+            { name: "VELŌRA", description: "واجهة متجر إلكتروني عصرية بتصميم منظم وتجربة تصفح متجاوبة.", tech: ["React", "Tailwind CSS", "Context API"], image: "velora", live: "https://amalmansour19.github.io/EcommerceShop/" },
+            { name: "Koda Store Dashboard", description: "واجهة لوحة تحكم لعرض بيانات المتجر ومعلوماته بصورة منظمة.", tech: ["React", "Tailwind CSS", "Charts"], image: "dashboard", live: "https://koda-store-dashboard.vercel.app/login" },
+            { name: "TasteCraft", description: "تجربة لتصفح وصفات الطعام بطريقة بسيطة ومنظمة.", tech: ["JavaScript", "HTML", "Tailwind CSS"], image: "tastecraft", live: "https://amalmansour19.github.io/TasteCraft/" },
         ],
     },
 
     about: {
         label: "نبذة بسيطة عني",
         title: "أهتم بالتفاصيل وأحب البرمجة.",
-        description:
-            "أنا أمل، مطوّرة واجهات أمامية باستخدام React، أحب تحويل الأفكار إلى واجهات واضحة وعصرية ومتجاوبة.",
-        paragraph:
-            "أهتم ببناء مكونات قابلة لإعادة الاستخدام، وتنظيم الصفحات، وتقديم حلول عملية تجعل تجربة المستخدم أسهل.",
-        highlights: [
-            "تصميم متجاوب مع مختلف الشاشات",
-            "مكونات React قابلة لإعادة الاستخدام",
-            "الربط مع واجهات API",
-            "واجهات تركز على احتياجات المستخدم",
-        ],
+        description: "أنا أمل، مطوّرة Full-Stack أحب تحويل الأفكار إلى تطبيقات ويب واضحة وعملية.",
+        paragraph: "أعمل على تطوير واجهات المستخدم ووظائف الخادم، مع الاهتمام بتنظيم الكود وبناء مكونات قابلة لإعادة الاستخدام.",
+        highlights: ["تصميم متجاوب مع مختلف الشاشات", "مكونات React قابلة لإعادة الاستخدام", "الربط مع واجهات API", "تطوير وظائف الـBackend"],
     },
 
     skills: {
@@ -84,32 +48,9 @@ export const ar = {
         title: "المهارات والتقنيات",
         description: "أهم التقنيات والأدوات التي أستخدمها في تطوير الويب.",
         groups: [
-            {
-                title: "تطوير الواجهات",
-                items: [
-                    "HTML5",
-                    "CSS3",
-                    "JavaScript",
-                    "React.js",
-                    "React Router",
-                    "Tailwind CSS",
-                    "Bootstrap",
-                ],
-            },
-            {
-                title: "الخلفية وواجهات API",
-                items: [
-                    "Node.js",
-                    "Express.js",
-                    "MongoDB",
-                    "Mongoose",
-                    "REST APIs",
-                ],
-            },
-            {
-                title: "الأدوات",
-                items: ["Git", "GitHub", "VS Code", "Figma", "Canva"],
-            },
+            { title: "تطوير الواجهات", items: ["HTML5", "CSS3", "JavaScript", "React.js", "React Router", "Tailwind CSS", "Bootstrap"] },
+            { title: "الخلفية وواجهات API", items: ["Node.js", "Express.js", "MongoDB", "Mongoose", "REST APIs"] },
+            { title: "الأدوات", items: ["Git", "GitHub", "VS Code", "Figma", "Canva"] },
         ],
     },
 
@@ -117,14 +58,7 @@ export const ar = {
         label: "خلفيتي التعليمية",
         title: "التعليم",
         description: "رحلتي الأكاديمية وتطوري المستمر.",
-        items: [
-            {
-                title: "بكالوريوس هندسة الحاسبات والنظم",
-                organization: "كلية الهندسة، جامعة الأزهر",
-                period: "2023 – 2028",
-                description: "أدرس حاليًا للحصول على الدرجة الهندسية.",
-            },
-        ],
+        items: [{ title: "بكالوريوس هندسة الحاسبات والنظم", organization: "كلية الهندسة، جامعة الأزهر", period: "2023 – 2028", description: "أدرس حاليًا للحصول على الدرجة الهندسية." }],
     },
 
     certifications: {
@@ -132,34 +66,17 @@ export const ar = {
         title: "التدريبات والشهادات",
         description: "برامج تدريبية ساهمت في تطوير مهاراتي التقنية.",
         items: [
-            {
-                title: "تطوير واجهات React الأمامية",
-                organization: "معهد تكنولوجيا المعلومات (ITI)",
-                period: "يوليو – أغسطس 2026",
-            },
-            {
-                title: "تطوير الواجهات الأمامية",
-                organization: "مبادرة رواد مصر الرقمية (DEPI)",
-                period: "2026",
-            },
-            {
-                title: "تطوير الويب Full-Stack",
-                organization: "أكاديمية SEF",
-                period: "مكتمل",
-            },
-            {
-                title: "تصميم تجربة وواجهة المستخدم UI/UX",
-                organization: "المعهد القومي للاتصالات (NTI)",
-                period: "",
-            },
+            { title: "تطوير واجهات React الأمامية", organization: "معهد تكنولوجيا المعلومات (ITI)", period: "يوليو – أغسطس 2026" },
+            { title: "تطوير الواجهات الأمامية", organization: "مبادرة رواد مصر الرقمية (DEPI)", period: "2026" },
+            { title: "تطوير الويب Full-Stack", organization: "أكاديمية SEF", period: "مكتمل" },
+            { title: "تصميم تجربة وواجهة المستخدم UI/UX", organization: "المعهد القومي للاتصالات (NTI)", period: "" },
         ],
     },
 
     contact: {
         label: "لنعمل معًا",
         title: "عندك مشروع في بالك؟",
-        description:
-            "احكي لي عن فكرتك، وخلينا نناقش إزاي أقدر أساعدك في تنفيذها.",
+        description: "احكي لي عن فكرتك، وخلينا نناقش إزاي أقدر أساعدك في تنفيذها.",
         name: "الاسم",
         email: "البريد الإلكتروني",
         service: "محتاج إيه؟",
