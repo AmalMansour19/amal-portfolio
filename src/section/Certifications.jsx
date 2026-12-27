@@ -36,7 +36,7 @@ export default function Certifications() {
     return (
         <section
             id="certifications"
-            className="bg-[#171411] px-5 py-20 text-[#F4EBDD] md:px-10"
+            className="bg-[#07111F] px-5 py-20 text-[#F5F7FB] md:px-10"
         >
             <div className="mx-auto max-w-6xl">
                 <SectionHeading
@@ -52,12 +52,12 @@ export default function Certifications() {
                     {certificates.map((certificate) => (
                         <article
                             key={certificate.title}
-                            className="group overflow-hidden rounded-2xl border border-[#D5B895]/20 bg-[#211C17] transition duration-300 hover:-translate-y-1 hover:border-[#D96535]/70"
+                            className="group overflow-hidden rounded-2xl border border-[#AAB7C8]/20 bg-[#211C17] transition duration-300 hover:-translate-y-1 hover:border-[#FF873F]/70"
                         >
                             <button
                                 type="button"
                                 onClick={() => setSelectedCertificate(certificate)}
-                                className="block w-full cursor-zoom-in bg-[#F4EBDD] p-3"
+                                className="block w-full cursor-zoom-in bg-[#F5F7FB] p-3"
                                 aria-label={`View ${certificate.title}`}
                             >
                                 <img
@@ -72,7 +72,7 @@ export default function Certifications() {
                             </button>
 
                             <div className="p-5">
-                                <p className="text-xs font-semibold uppercase tracking-wider text-[#D96535]">
+                                <p className="text-xs font-semibold uppercase tracking-wider text-[#FF873F]">
                                     {certificate.issuer}
                                 </p>
 
@@ -80,7 +80,7 @@ export default function Certifications() {
                                     {certificate.title}
                                 </h3>
 
-                                <p className="mt-2 text-sm text-[#B6A99A]">
+                                <p className="mt-2 text-sm text-[#9AA8BA]">
                                     {certificate.date}
                                 </p>
 
@@ -88,7 +88,7 @@ export default function Certifications() {
                                     href={certificate.link}
                                     target="_blank"
                                     rel="noreferrer"
-                                    className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#D5B895] hover:text-[#D96535]"
+                                    className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#AAB7C8] hover:text-[#FF873F]"
                                 >
                                     {isArabic ? "عرض الشهادة على LinkedIn" : "View Certificate"}
                                     <span aria-hidden="true">↗</span>
@@ -116,7 +116,7 @@ export default function Certifications() {
                             <button
                                 type="button"
                                 onClick={() => setSelectedCertificate(null)}
-                                className="rounded-lg px-3 py-2 text-xl text-[#F4EBDD] hover:bg-white/10"
+                                className="rounded-lg px-3 py-2 text-xl text-[#F5F7FB] hover:bg-white/10"
                                 aria-label="Close certificate"
                             >
                                 ×
@@ -133,7 +133,7 @@ export default function Certifications() {
                             href={selectedCertificate.link}
                             target="_blank"
                             rel="noreferrer"
-                            className="mt-4 inline-block text-sm text-[#D5B895] hover:text-[#D96535]"
+                            className="mt-4 inline-block text-sm text-[#AAB7C8] hover:text-[#FF873F]"
                         >
                             {isArabic ? "فتح الشهادة على LinkedIn ↗" : "Open on LinkedIn ↗"}
                         </a>
