@@ -10,78 +10,12 @@ import househaven from "../assets/househaven.png";
 import shop from "../assets/shop.png";
 
 const projects = [
-    {
-        title: "Eventora",
-        category: { en: "Event Discovery", ar: "اكتشاف الفعاليات" },
-        description: {
-            en: "Discover events through a responsive interface with interactive browsing and organized content.",
-            ar: "منصة لاكتشاف الفعاليات بواجهة متجاوبة وتصفح تفاعلي ومحتوى منظم.",
-        },
-        tech: ["React", "React Router", "Axios", "Tailwind"],
-        number: "01",
-        image: eventoraImage,
-        live: "https://eventora-event-platform-k5om.vercel.app/",
-    },
-    {
-        title: "VELŌRA.",
-        category: { en: "E-Commerce", ar: "متجر إلكتروني" },
-        description: {
-            en: "A modern storefront with product details, cart, wishlist and authentication features.",
-            ar: "متجر عصري يعرض المنتجات وتفاصيلها مع السلة والمفضلة وتسجيل الدخول.",
-        },
-        tech: ["React", "Tailwind", "REST API", "Context API"],
-        number: "02",
-        image: store,
-        live: "https://amalmansour19.github.io/EcommerceShop/",
-    },
-    {
-        title: "Koda Store Dashboard",
-        category: { en: "Admin Dashboard", ar: "لوحة تحكم إدارية" },
-        description: {
-            en: "A dashboard interface for organizing store information, products and orders.",
-            ar: "لوحة تحكم لإدارة بيانات المتجر والمنتجات والطلبات من خلال واجهة منظمة.",
-        },
-        tech: ["React", "Tailwind CSS", "Charts"],
-        number: "03",
-        image: dashboardImage,
-        live: "https://koda-store-dashboard.vercel.app/login",
-    },
-    {
-        title: "TasteCraft",
-        category: { en: "Recipe Web App", ar: "تطبيق وصفات" },
-        description: {
-            en: "A recipe-focused web experience with clean layouts and easy content discovery.",
-            ar: "تطبيق للوصفات بتصميم منظم يساعد على استكشاف المحتوى والوصول إليه بسهولة.",
-        },
-        tech: ["JavaScript", "HTML5", "Tailwind"],
-        number: "04",
-        image: tastecraft,
-        live: "https://amalmansour19.github.io/TasteCraft/",
-    },
-    {
-        title: "House Heaven",
-        category: { en: "Web Application", ar: "تطبيق ويب" },
-        description: {
-            en: "A responsive interface featuring structured layouts and smooth visual interactions.",
-            ar: "واجهة متجاوبة بتنسيقات منظمة وتفاصيل بصرية سلسة.",
-        },
-        tech: ["React", "Bootstrap", "Framer Motion"],
-        number: "05",
-        image: househaven,
-        live: "https://amalmansour19.github.io/project3/",
-    },
-    {
-        title: "Store",
-        category: { en: "E-Commerce Website", ar: "واجهة متجر إلكتروني" },
-        description: {
-            en: "A product-focused storefront built with HTML and CSS.",
-            ar: "واجهة متجر باستخدام HTML وCSS مع التركيز على عرض المنتجات.",
-        },
-        tech: ["HTML5", "CSS3"],
-        number: "06",
-        image: shop,
-        live: "https://amalmansour19.github.io/project2/",
-    },
+{ title:"WASLA", category:{en:"Collaborative Graduation Project",ar:"مشروع تخرج جماعي"}, description:{en:"A tourism platform connecting travelers with local guides. Contributed to the React app, role-based navigation, admin experience and destination flows.",ar:"منصة سياحية تربط المسافرين بالمرشدين المحليين. ساهمت في تطبيق React والتنقل حسب الأدوار وتجربة الإدارة والوجهات."}, tech:["React","Vite","Tailwind CSS","React Router","Context API"], number:"01", image:househaven, github:"https://github.com/AmalMansour19/WASLA" },
+{ title:"Eventora", category:{en:"Event Discovery Platform",ar:"منصة اكتشاف الفعاليات"}, description:{en:"A React app for discovering events, with search, filters, pagination, event details, favorites and protected user flows.",ar:"تطبيق React لاكتشاف الفعاليات، مع البحث والتصفية وتفاصيل الأحداث والمفضلة ومسارات المستخدم المحمية."}, tech:["React","React Router","Axios","Tailwind CSS","REST APIs"], number:"02", image:eventoraImage, live:"https://eventora-event-platform.vercel.app/", github:"https://github.com/AmalMansour19/eventora-event-platform" },
+{ title:"Admin Dashboard", category:{en:"Team-Based Frontend Project",ar:"مشروع واجهات ضمن فريق"}, description:{en:"Contributed product management, add/edit flows, top products and recent orders, integrating REST API data.",ar:"ساهمت في إدارة المنتجات وإضافتها وتعديلها وأقسام المنتجات الأعلى والطلبات الأخيرة مع ربط REST API."}, tech:["React","Tailwind CSS","React Router","REST APIs"], number:"03", image:dashboardImage, live:"https://m2-dashboard-psi.vercel.app/", github:"https://github.com/AmalMansour19/Dashboard" },
+{ title:"E-Commerce Store", category:{en:"Frontend Application",ar:"تطبيق واجهة متجر إلكتروني"}, description:{en:"A responsive React storefront focused on reusable components and a straightforward product-browsing experience.",ar:"واجهة متجر إلكتروني متجاوبة باستخدام React ومكونات قابلة لإعادة الاستخدام وتجربة تصفح واضحة."}, tech:["React","JavaScript","Vite"], number:"04", image:store, live:"https://ecommerce-store-tawny-eight.vercel.app/", github:"https://github.com/AmalMansour19/Ecommerce-Store" },
+{ title:"E-Commerce Backend API", category:{en:"Collaborative Backend Project",ar:"مشروع Backend تدريبي جماعي"}, description:{en:"Contributed to an API with JWT authentication, role-based authorization, products, carts, wishlists, orders, OTP flows and image uploads.",ar:"ساهمت في API يتضمن JWT والصلاحيات حسب الدور والمنتجات والسلة والمفضلة والطلبات وOTP ورفع الصور."}, tech:["Node.js","Express.js","MongoDB","Mongoose","JWT","Stripe"], number:"05", image:shop, github:"https://github.com/AmalMansour19/e-commerce-backend" },
+{ title:"FIXFLOW", category:{en:"Individual Graduation Project · In Progress",ar:"مشروع تخرج فردي · قيد التطوير"}, description:{en:"A maintenance management system in development, planned with role-based access for admins, managers, technicians and employees.",ar:"نظام لإدارة الصيانة قيد التطوير، مع صلاحيات للمسؤولين ومديري الصيانة والفنيين والموظفين."}, tech:["React","TypeScript","Node.js","Express.js","MongoDB"], number:"06", image:tastecraft }
 ];
 
 function Projects() {
@@ -136,7 +70,7 @@ function Projects() {
                         >
                             {/* Image */}
                             <a
-                                href={project.live}
+                                href={project.live || project.github || "#work"}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 aria-label={`${isArabic ? "عرض مشروع" : "View project"} ${project.title}`}
