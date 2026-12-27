@@ -40,7 +40,7 @@ const projectGroups = [
                 title: "Admin Dashboard",
                 tech: "React · Tailwind · REST APIs",
                 image: dashboardImage,
-                live: "https://m2-dashboard-psi.vercel.app/",
+                live: "https://koda-store-dashboard.vercel.app/",
                 github: "https://github.com/AmalMansour19/Dashboard",
             },
             {
