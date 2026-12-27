@@ -1,181 +1,20 @@
 export const ar = {
-    nav: {
-        home: "الرئيسية",
-        work: "مشاريعي",
-        about: "نبذة عني",
-        skills: "مهاراتي",
-        education: "التعليم",
-        contact: "تواصل معي",
-        talk: "لنتحدث",
-        language: "English",
-    },
-
-    hero: {
-        eyebrow: "أهلًا، أنا أمل منصور",
-        titleStart: "مطوّرة",
-        titleHighlight: "واجهات أمامية",
-        titleEnd: "باستخدام React",
-        description:
-            "أبني واجهات ويب متجاوبة باستخدام React وJavaScript، وأعمل حاليًا على تطوير مهاراتي في الـBackend.",
-        primary: "مشاريعي",
-        secondary: "تواصل معي",
-    },
-
-    projects: {
-        label: "أعمالي",
-        title: "مشاريع مختارة",
-        description:
-            "مجموعة من مشاريعي التي تعكس اهتمامي ببناء تجارب ويب عملية ومتجاوبة.",
-        live: "معاينة الموقع",
-        code: "الكود المصدري",
-        items: [
-            {
-                name: "Eventora",
-                description:
-                    "منصة لاكتشاف الفعاليات وتصفح الأحداث والتعرّف على تفاصيلها.",
-                tech: ["React", "React Router", "Axios", "Tailwind CSS"],
-                image: "eventora",
-                live: "https://eventora-event-platform-k5om.vercel.app/",
-            },
-            {
-                name: "VELŌRA",
-                description:
-                    "واجهة متجر إلكتروني عصرية بتصميم منظم وتجربة تصفح متجاوبة.",
-                tech: ["React", "Tailwind CSS", "Context API"],
-                image: "velora",
-                live: "https://amalmansour19.github.io/EcommerceShop/",
-            },
-            {
-                name: "Koda Store Dashboard",
-                description:
-                    "واجهة لوحة تحكم لعرض بيانات المتجر ومعلوماته بصورة منظمة.",
-                tech: ["React", "Tailwind CSS", "Charts"],
-                image: "dashboard",
-                live: "https://koda-store-dashboard.vercel.app/login",
-            },
-            {
-                name: "TasteCraft",
-                description:
-                    "تجربة لتصفح وصفات الطعام بطريقة بسيطة ومنظمة.",
-                tech: ["JavaScript", "HTML", "Tailwind CSS"],
-                image: "tastecraft",
-                live: "https://amalmansour19.github.io/TasteCraft/",
-            },
-        ],
-    },
-
-    about: {
-        label: "نبذة بسيطة عني",
-        title: "أهتم بالتفاصيل وأحب البرمجة.",
-        description:
-            "أنا أمل، مطوّرة واجهات أمامية باستخدام React، أحب تحويل الأفكار إلى واجهات واضحة وعصرية ومتجاوبة.",
-        paragraph:
-            "أهتم ببناء مكونات قابلة لإعادة الاستخدام، وتنظيم الصفحات، وتقديم حلول عملية تجعل تجربة المستخدم أسهل.",
-        highlights: [
-            "تصميم متجاوب مع مختلف الشاشات",
-            "مكونات React قابلة لإعادة الاستخدام",
-            "الربط مع واجهات API",
-            "واجهات تركز على احتياجات المستخدم",
-        ],
-    },
-
-    skills: {
-        label: "أدواتي",
-        title: "المهارات والتقنيات",
-        description: "أهم التقنيات والأدوات التي أستخدمها في تطوير الويب.",
-        groups: [
-            {
-                title: "تطوير الواجهات",
-                items: [
-                    "HTML5",
-                    "CSS3",
-                    "JavaScript",
-                    "React.js",
-                    "React Router",
-                    "Tailwind CSS",
-                    "Bootstrap",
-                ],
-            },
-            {
-                title: "الخلفية وواجهات API",
-                items: [
-                    "Node.js",
-                    "Express.js",
-                    "MongoDB",
-                    "Mongoose",
-                    "REST APIs",
-                ],
-            },
-            {
-                title: "الأدوات",
-                items: ["Git", "GitHub", "VS Code", "Figma", "Canva"],
-            },
-        ],
-    },
-
-    education: {
-        label: "خلفيتي التعليمية",
-        title: "التعليم",
-        description: "رحلتي الأكاديمية وتطوري المستمر.",
-        items: [
-            {
-                title: "بكالوريوس هندسة الحاسبات والنظم",
-                organization: "كلية الهندسة، جامعة الأزهر",
-                period: "2023 – 2028",
-                description: "أدرس حاليًا للحصول على الدرجة الهندسية.",
-            },
-        ],
-    },
-
-    certifications: {
-        label: "التعلم المستمر",
-        title: "التدريبات والشهادات",
-        description: "برامج تدريبية ساهمت في تطوير مهاراتي التقنية.",
-        items: [
-            {
-                title: "تطوير واجهات React الأمامية",
-                organization: "معهد تكنولوجيا المعلومات (ITI)",
-                period: "يوليو – أغسطس 2026",
-            },
-            {
-                title: "تطوير الواجهات الأمامية",
-                organization: "مبادرة رواد مصر الرقمية (DEPI)",
-                period: "2026",
-            },
-            {
-                title: "تطوير الويب Full-Stack",
-                organization: "أكاديمية SEF",
-                period: "مكتمل",
-            },
-            {
-                title: "تصميم تجربة وواجهة المستخدم UI/UX",
-                organization: "المعهد القومي للاتصالات (NTI)",
-                period: "",
-            },
-        ],
-    },
-
-    contact: {
-        label: "لنعمل معًا",
-        title: "عندك مشروع في بالك؟",
-        description:
-            "احكي لي عن فكرتك، وخلينا نناقش إزاي أقدر أساعدك في تنفيذها.",
-        name: "الاسم",
-        email: "البريد الإلكتروني",
-        service: "محتاج إيه؟",
-        subject: "عنوان الرسالة",
-        message: "احكي لي عن مشروعك...",
-        send: "إرسال الرسالة",
-        sending: "جاري الإرسال...",
-        success: "تم إرسال رسالتك بنجاح!",
-        error: "حصلت مشكلة أثناء الإرسال. حاول مرة أخرى.",
-        emailOption: "استفسار عام",
-        projectOption: "موقع أو تطبيق ويب",
-        otherOption: "أخرى",
-    },
-
-    footer: {
-        text: "تم تصميم وتطوير الموقع بعناية بواسطة أمل منصور.",
-        rights: "جميع الحقوق محفوظة.",
-    },
+  nav: { home: "الرئيسية", work: "المشاريع", about: "نبذة عني", skills: "المهارات", education: "التعليم", experience: "التدريب", services: "الخدمات", contact: "تواصل", talk: "لنتحدث", language: "English" },
+  hero: { eyebrow: "أمل منصور", titleStart: "مطوّرة", titleHighlight: "Full-Stack", titleEnd: "", description: "أبني تطبيقات ويب من الواجهة إلى الخلفية باستخدام React وNode.js وMongoDB، مع اهتمام بتنظيم الكود وجودة التنفيذ.", primary: "استعرض مشاريعي", secondary: "تواصل معي" },
+  projects: { label: "أعمال مختارة", title: "مشاريعي", description: "مجموعة من تطبيقات الويب ومشاريع التطوير، مع روابط الكود والمعاينة المتاحة.", live: "معاينة الموقع", code: "الكود المصدري", items: [] },
+  about: { label: "نبذة عني", title: "من الواجهة إلى التنفيذ.", description: "أنا أمل منصور، طالبة هندسة النظم والحاسبات ومهتمة بتطوير تطبيقات الويب Full-Stack.", paragraph: "بحب أحوّل متطلبات المشروع لتطبيق شغال وتجربة استخدام واضحة. اشتغلت على واجهات React وربط الـ APIs وخصائص في الـ Backend، مع الاهتمام بتنظيم الكود وسهولة استخدام التطبيق.", highlights: ["بناء واجهات متجاوبة باستخدام React", "تطوير REST APIs باستخدام Node.js وExpress", "التعامل مع MongoDB وتدفقات تسجيل الدخول", "التعاون باستخدام Git وتنظيم مراحل التطوير"] },
+  skills: { label: "المهارات التقنية", title: "التقنيات التي أستخدمها", description: "نظرة عملية على التقنيات المستخدمة في مشاريعي.", groups: [
+    { title: "Frontend", items: ["HTML5", "CSS3", "JavaScript (ES6+)", "TypeScript", "React.js", "React Router", "Context API", "Tailwind CSS", "Bootstrap"] },
+    { title: "Backend & Data", items: ["Node.js", "Express.js", "MongoDB", "Mongoose", "REST APIs", "JWT", "CRUD", "Joi"] },
+    { title: "Tools & Integrations", items: ["Git", "GitHub", "Vite", "Postman", "Axios", "Cloudinary", "Multer", "Nodemailer", "Stripe"] }
+  ] },
+  education: { label: "التعليم", title: "الخلفية الهندسية", description: "الدراسة الأكاديمية بالتوازي مع التطبيق العملي في تطوير البرمجيات.", items: [{ title: "بكالوريوس الهندسة — هندسة النظم والحاسبات", organization: "جامعة الأزهر، كلية الهندسة بنات", period: "أكتوبر 2023 – متوقع يونيو 2028", description: "أدرس حاليًا في السنة الرابعة من برنامج الهندسة الممتد لخمس سنوات." }] },
+  certifications: { label: "التدريب والشهادات", title: "التعلم والتطوير", description: "برامج تدريبية وإنجازات موثقة.", items: [
+    { title: "React Frontend Development", organization: "مبادرة رواد مصر الرقمية DEPI", period: "2026" },
+    { title: "React.js Track", organization: "معهد تكنولوجيا المعلومات ITI", period: "2026" },
+    { title: "Full-Stack Development", organization: "أكاديمية SEF", period: "Backend 99.05% · Assessment 97.98% · Project 99% · المركز الرابع" },
+    { title: "Exploratory Tester & Reproduction Tester", organization: "Test IO", period: "شهادتان معتمدتان" }
+  ] },
+  contact: { label: "تواصل", title: "خلينا نتكلم عن مشروعك.", description: "لو عندك فرصة عمل أو مشروع Freelance أو تعاون، ابعتلي تفاصيلك.", name: "اسمك", email: "البريد الإلكتروني", service: "محتاج إيه؟", subject: "عنوان الرسالة", message: "احكي لي عن مشروعك...", send: "إرسال الرسالة", sending: "جاري الإرسال...", success: "تم إرسال رسالتك بنجاح!", error: "حصلت مشكلة أثناء الإرسال. حاول مرة أخرى.", emailOption: "استفسار عام", projectOption: "موقع أو تطبيق ويب", otherOption: "أخرى" },
+  footer: { text: "أمل منصور — مطوّرة Full-Stack.", rights: "جميع الحقوق محفوظة." }
 };

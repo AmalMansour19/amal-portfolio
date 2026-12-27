@@ -59,15 +59,15 @@ function Skills() {
         <section
             id="skills"
             dir={isArabic ? "rtl" : "ltr"}
-            className="relative isolate overflow-hidden bg-[#171411] px-5 py-24 text-[#F4EBDD] sm:px-8 lg:px-10 lg:py-28"
+            className="relative isolate overflow-hidden bg-[#07111F] px-5 py-24 text-[#F5F7FB] sm:px-8 lg:px-10 lg:py-28"
         >
             <div
                 aria-hidden="true"
-                className="pointer-events-none absolute -left-40 top-1/4 -z-10 h-96 w-96 rounded-full bg-[#D96535]/10 blur-[130px]"
+                className="pointer-events-none absolute -left-40 top-1/4 -z-10 h-96 w-96 rounded-full bg-[#FF873F]/10 blur-[130px]"
             />
             <div
                 aria-hidden="true"
-                className="pointer-events-none absolute -right-40 bottom-0 -z-10 h-96 w-96 rounded-full bg-[#D5B895]/[0.06] blur-[130px]"
+                className="pointer-events-none absolute -right-40 bottom-0 -z-10 h-96 w-96 rounded-full bg-[#AAB7C8]/[0.06] blur-[130px]"
             />
 
             <div className="mx-auto max-w-7xl">
@@ -90,26 +90,26 @@ function Skills() {
                     {skillGroups.map((group, index) => (
                         <article
                             key={group.title.en}
-                            className="group relative overflow-hidden rounded-2xl border border-[#D5B895]/10 bg-[#211D18]/80 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#D96535]/40 hover:shadow-[0_12px_40px_rgba(217,101,53,0.09)] sm:p-7"
+                            className="group relative overflow-hidden rounded-2xl border border-[#AAB7C8]/10 bg-[#0D1C30]/80 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#FF873F]/40 hover:shadow-[0_12px_40px_rgba(217,101,53,0.09)] sm:p-7"
                         >
                             <div
                                 aria-hidden="true"
-                                className="pointer-events-none absolute -right-16 -top-16 h-40 w-40 rounded-full bg-[#D96535]/0 blur-[70px] transition-colors duration-500 group-hover:bg-[#D96535]/10"
+                                className="pointer-events-none absolute -right-16 -top-16 h-40 w-40 rounded-full bg-[#FF873F]/0 blur-[70px] transition-colors duration-500 group-hover:bg-[#FF873F]/10"
                             />
 
                             <div className="relative flex items-center justify-between gap-3">
-                                <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#D96535]/20 bg-[#D96535]/[0.08] font-mono text-sm text-[#D96535]">
+                                <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#FF873F]/20 bg-[#FF873F]/[0.08] font-mono text-sm text-[#FF873F]">
                                     {String(index + 1).padStart(2, "0")}
                                 </span>
 
-                                <span className="h-px flex-1 bg-gradient-to-l from-[#D5B895]/20 to-transparent" />
+                                <span className="h-px flex-1 bg-gradient-to-l from-[#AAB7C8]/20 to-transparent" />
                             </div>
 
-                            <h3 className="relative mt-6 text-lg font-semibold text-[#F4EBDD]">
+                            <h3 className="relative mt-6 text-lg font-semibold text-[#F5F7FB]">
                                 {group.title[isArabic ? "ar" : "en"]}
                             </h3>
 
-                            <p className="relative mt-2 text-xs leading-6 text-[#B6A99A]">
+                            <p className="relative mt-2 text-xs leading-6 text-[#9AA8BA]">
                                 {group.description[isArabic ? "ar" : "en"]}
                             </p>
 
@@ -117,15 +117,15 @@ function Skills() {
                                 {group.skills.map((skill) => (
                                     <span
                                         key={skill}
-                                        className="rounded-lg border border-[#D5B895]/10 bg-[#171411]/70 px-3 py-2 text-xs text-[#D5B895] transition-all duration-300 hover:border-[#D96535]/40 hover:bg-[#D96535]/[0.08] hover:text-[#F4EBDD]"
+                                        className="rounded-lg border border-[#AAB7C8]/10 bg-[#07111F]/70 px-3 py-2 text-xs text-[#AAB7C8] transition-all duration-300 hover:border-[#FF873F]/40 hover:bg-[#FF873F]/[0.08] hover:text-[#F5F7FB]"
                                     >
                                         {skill}
                                     </span>
                                 ))}
                             </div>
 
-                            <div className="relative mt-6 h-px overflow-hidden bg-[#D5B895]/10">
-                                <div className="h-full w-0 bg-[#D96535] transition-all duration-500 group-hover:w-full" />
+                            <div className="relative mt-6 h-px overflow-hidden bg-[#AAB7C8]/10">
+                                <div className="h-full w-0 bg-[#FF873F] transition-all duration-500 group-hover:w-full" />
                             </div>
                         </article>
                     ))}

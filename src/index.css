@@ -12,7 +12,7 @@ html {
 
 body {
   margin: 0;
-  background: #080b12;
+  background: #07111F;
   font-family: Inter, system-ui, sans-serif;
 }
 
@@ -22,7 +22,7 @@ body {
 
 ::selection {
   background: #22d3ee;
-  color: #080b12;
+  color: #07111F;
 }
 
 
@@ -39,3 +39,6 @@ body {
 }
 
 
+
+:root { color-scheme: dark; }
+body { color: #F5F7FB; }

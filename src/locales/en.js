@@ -1,184 +1,20 @@
 export const en = {
-    nav: {
-        home: "Home",
-        work: "Projects",
-        about: "About",
-        skills: "Skills",
-        education: "Education",
-        contact: "Contact",
-        talk: "Let's Talk",
-        language: "عربي",
-    },
-
-    hero: {
-        eyebrow: "HELLO, I'M AMAL MANSOUR",
-        titleStart: "Frontend",
-        titleHighlight: "Developer",
-        titleEnd: "with React.js",
-        description:
-            "I build responsive web interfaces with React and JavaScript, and I'm expanding my skills in backend development.",
-        primary: "View Projects",
-        secondary: "Contact Me",
-    },
-
-    projects: {
-        label: "MY WORK",
-        title: "Selected Projects",
-        description:
-            "A selection of projects showcasing my approach to building useful, responsive web experiences.",
-        live: "Live Demo",
-        code: "Source Code",
-        items: [
-            {
-                name: "Eventora",
-                description:
-                    "An event discovery platform built around browsing events and exploring event details.",
-                tech: ["React", "React Router", "Axios", "Tailwind CSS"],
-                image: "eventora",
-                live: "https://eventora-event-platform-k5om.vercel.app/",
-            },
-            {
-                name: "VELŌRA",
-                description:
-                    "A modern e-commerce storefront with a clean layout and responsive product experience.",
-                tech: ["React", "Tailwind CSS", "Context API"],
-                image: "velora",
-                live: "https://amalmansour19.github.io/EcommerceShop/",
-            },
-            {
-                name: "Koda Store Dashboard",
-                description:
-                    "An admin dashboard concept for presenting store information and data in an organized interface.",
-                tech: ["React", "Tailwind CSS", "Charts"],
-                image: "dashboard",
-                live: "https://koda-store-dashboard.vercel.app/login",
-            },
-            {
-                name: "TasteCraft",
-                description:
-                    "A recipe discovery experience designed to make browsing recipes simple and enjoyable.",
-                tech: ["JavaScript", "HTML", "Tailwind CSS"],
-                image: "tastecraft",
-                live: "https://amalmansour19.github.io/TasteCraft/",
-            },
-        ],
-    },
-
-    about: {
-        label: "A LITTLE ABOUT ME",
-        title: "Design-minded. Code-driven.",
-        description:
-            "I'm Amal, a React Front-End Developer who enjoys turning ideas into clean, responsive, and accessible interfaces.",
-        paragraph:
-            "I focus on reusable components, clear layouts, and practical solutions that help users navigate digital products with ease.",
-        highlights: [
-            "Responsive web design",
-            "Reusable React components",
-            "API integration",
-            "User-focused interfaces",
-        ],
-    },
-
-    skills: {
-        label: "MY TOOLKIT",
-        title: "Skills & Technologies",
-        description:
-            "The tools I use to build and improve web experiences.",
-        groups: [
-            {
-                title: "Frontend",
-                items: [
-                    "HTML5",
-                    "CSS3",
-                    "JavaScript",
-                    "React.js",
-                    "React Router",
-                    "Tailwind CSS",
-                    "Bootstrap",
-                ],
-            },
-            {
-                title: "Backend & APIs",
-                items: [
-                    "Node.js",
-                    "Express.js",
-                    "MongoDB",
-                    "Mongoose",
-                    "REST APIs",
-                ],
-            },
-            {
-                title: "Tools",
-                items: ["Git", "GitHub", "VS Code", "Figma", "Canva"],
-            },
-        ],
-    },
-
-    education: {
-        label: "MY BACKGROUND",
-        title: "Education",
-        description:
-            "My academic background and ongoing learning journey.",
-        items: [
-            {
-                title: "B.Sc. in Computer & Systems Engineering",
-                organization: "Faculty of Engineering, Al-Azhar University",
-                period: "2023 – 2028",
-                description: "Currently pursuing my engineering degree.",
-            },
-        ],
-    },
-
-    certifications: {
-        label: "ALWAYS LEARNING",
-        title: "Training & Certifications",
-        description:
-            "Selected training programs that support my development journey.",
-        items: [
-            {
-                title: "React Front-End Development",
-                organization: "Information Technology Institute (ITI)",
-                period: "July – August 2026",
-            },
-            {
-                title: "Frontend Development",
-                organization: "Digital Egypt Pioneers Initiative (DEPI)",
-                period: "2026",
-            },
-            {
-                title: "Full-Stack Web Development",
-                organization: "SEF Academy",
-                period: "Completed",
-            },
-            {
-                title: "UI/UX Design",
-                organization: "National Telecommunication Institute (NTI)",
-                period: "",
-            },
-        ],
-    },
-
-    contact: {
-        label: "LET'S WORK TOGETHER",
-        title: "Have a project in mind?",
-        description:
-            "Tell me what you're building. Let's discuss how I can help bring your idea to life.",
-        name: "Your Name",
-        email: "Email Address",
-        service: "What do you need?",
-        subject: "Subject",
-        message: "Tell me about your project...",
-        send: "Send Message",
-        sending: "Sending...",
-        success: "Your message has been sent successfully!",
-        error: "Something went wrong. Please try again.",
-        emailOption: "Email",
-        projectOption: "Website / Web App",
-        otherOption: "Other",
-    },
-
-    footer: {
-        text: "Designed and built with care by Amal Mansour.",
-        rights: "All rights reserved.",
-    },
+  nav: { home: "Home", work: "Projects", about: "About", skills: "Skills", education: "Education", experience: "Training", services: "Services", contact: "Contact", talk: "Let's Talk", language: "عربي" },
+  hero: { eyebrow: "AMAL MANSOUR", titleStart: "Full-Stack", titleHighlight: "Developer", titleEnd: "", description: "I build web applications from interface to backend using React, Node.js and MongoDB, with attention to clear structure and practical details.", primary: "View Projects", secondary: "Contact Me" },
+  projects: { label: "SELECTED WORK", title: "Projects", description: "A selection of web applications and development work, with the code and live versions where available.", live: "Live Demo", code: "Source Code", items: [] },
+  about: { label: "ABOUT", title: "From interface to implementation.", description: "I'm Amal Mansour, a Systems & Computers Engineering student focused on full-stack web development.", paragraph: "I enjoy turning requirements into working web experiences. My work spans React interfaces, API integration and backend features, with an emphasis on maintainable code and clear user flows.", highlights: ["Building responsive interfaces with React", "Developing REST APIs with Node.js and Express", "Working with MongoDB and authentication flows", "Collaborating through Git and structured workflows"] },
+  skills: { label: "TECHNICAL SKILLS", title: "Tools I work with", description: "A practical overview of the technologies used across my projects.", groups: [
+    { title: "Frontend", items: ["HTML5", "CSS3", "JavaScript (ES6+)", "TypeScript", "React.js", "React Router", "Context API", "Tailwind CSS", "Bootstrap"] },
+    { title: "Backend & Data", items: ["Node.js", "Express.js", "MongoDB", "Mongoose", "REST APIs", "JWT", "CRUD", "Joi"] },
+    { title: "Tools & Integrations", items: ["Git", "GitHub", "Vite", "Postman", "Axios", "Cloudinary", "Multer", "Nodemailer", "Stripe"] }
+  ] },
+  education: { label: "EDUCATION", title: "Engineering background", description: "Academic study alongside practical software development.", items: [{ title: "Bachelor of Engineering — Systems & Computers Engineering", organization: "Al-Azhar University, Faculty of Engineering (Girls)", period: "October 2023 – Expected June 2028", description: "Currently in the fourth year of the five-year engineering program." }] },
+  certifications: { label: "TRAINING & CERTIFICATIONS", title: "Learning and development", description: "Selected training programs and verified achievements.", items: [
+    { title: "React Frontend Development", organization: "Digital Egypt Pioneers Initiative (DEPI)", period: "2026" },
+    { title: "React.js Track", organization: "Information Technology Institute (ITI)", period: "2026" },
+    { title: "Full-Stack Development", organization: "SEF Academy", period: "Backend 99.05% · Assessment 97.98% · Project 99% · Ranked 4th" },
+    { title: "Exploratory Tester & Reproduction Tester", organization: "Test IO", period: "Certified" }
+  ] },
+  contact: { label: "CONTACT", title: "Let's discuss your project.", description: "For development opportunities, freelance work or collaboration, send me a message.", name: "Your Name", email: "Email Address", service: "What do you need?", subject: "Subject", message: "Tell me about your project...", send: "Send Message", sending: "Sending...", success: "Your message has been sent successfully!", error: "Something went wrong. Please try again.", emailOption: "General inquiry", projectOption: "Website / Web App", otherOption: "Other" },
+  footer: { text: "Amal Mansour — Full-Stack Developer.", rights: "All rights reserved." }
 };
