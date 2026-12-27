@@ -15,22 +15,22 @@ function About() {
 
     const highlights = [
         {
-            title: "React",
+            title: "React Frontend",
             description: about.highlights[0],
             number: "01",
         },
         {
-            title: "JavaScript",
+            title: "Backend APIs",
             description: about.highlights[1],
             number: "02",
         },
         {
-            title: "API Integration",
+            title: "Databases",
             description: about.highlights[2],
             number: "03",
         },
         {
-            title: "UI / UX",
+            title: "Team Workflow",
             description: about.highlights[3],
             number: "04",
         },
@@ -93,7 +93,7 @@ function About() {
                             </span>
 
                             <span className="rounded-full border border-[#FF873F]/30 px-4 py-2 text-xs font-medium text-[#AAB7C8]">
-                                React · Frontend
+                                Full-Stack Development
                             </span>
                         </div>
                     </div>
