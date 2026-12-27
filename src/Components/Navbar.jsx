@@ -12,6 +12,7 @@ export default function Navbar() {
         { label: t.nav.about, href: "#about" },
         { label: t.nav.skills, href: "#skills" },
         { label: t.nav.education, href: "#education" },
+        { label: t.nav.services, href: "#services" },
         { label: t.nav.experience, href: "#certifications" },
         { label: t.nav.contact, href: "#contact" },
     ];
