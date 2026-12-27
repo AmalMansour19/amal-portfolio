@@ -5,7 +5,7 @@ import { useLanguage } from "../context/LanguageContext";
 const services = [
     {
         number: "01",
-        title: { en: "React Development", ar: "تطوير واجهات React" },
+        title: { en: "React Development", ar: "تطوير تطبيقات الويب" },
         description: {
             en: "Reusable React components and organized interfaces tailored to your project.",
             ar: "مكونات React قابلة لإعادة الاستخدام وواجهات منظمة تناسب احتياجات مشروعك.",
