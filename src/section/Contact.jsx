@@ -107,22 +107,22 @@ function Contact() {
     };
 
     const inputClass =
-        "w-full rounded-xl border border-[#D5B895]/15 bg-[#171411]/80 px-4 py-3.5 text-sm text-[#F4EBDD] outline-none transition placeholder:text-[#B6A99A]/50 focus:border-[#D96535]/60 focus:ring-2 focus:ring-[#D96535]/10";
+        "w-full rounded-xl border border-[#AAB7C8]/15 bg-[#07111F]/80 px-4 py-3.5 text-sm text-[#F5F7FB] outline-none transition placeholder:text-[#9AA8BA]/50 focus:border-[#FF873F]/60 focus:ring-2 focus:ring-[#FF873F]/10";
 
     return (
         <section
             id="contact"
             dir={isArabic ? "rtl" : "ltr"}
-            className="relative isolate overflow-hidden bg-[#171411] px-5 py-24 text-[#F4EBDD] sm:px-8 lg:px-10 lg:py-32"
+            className="relative isolate overflow-hidden bg-[#07111F] px-5 py-24 text-[#F5F7FB] sm:px-8 lg:px-10 lg:py-32"
         >
             <div
                 aria-hidden="true"
-                className="pointer-events-none absolute -left-40 top-1/4 -z-10 h-96 w-96 rounded-full bg-[#D96535]/10 blur-[130px]"
+                className="pointer-events-none absolute -left-40 top-1/4 -z-10 h-96 w-96 rounded-full bg-[#FF873F]/10 blur-[130px]"
             />
 
             <div
                 aria-hidden="true"
-                className="pointer-events-none absolute -right-40 bottom-0 -z-10 h-96 w-96 rounded-full bg-[#D5B895]/[0.06] blur-[130px]"
+                className="pointer-events-none absolute -right-40 bottom-0 -z-10 h-96 w-96 rounded-full bg-[#AAB7C8]/[0.06] blur-[130px]"
             />
 
             <div className="mx-auto max-w-7xl">
@@ -136,21 +136,21 @@ function Contact() {
                 <div className="mt-12 grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12">
                     {/* Contact information */}
                     <div className="flex flex-col gap-4">
-                        <div className="group rounded-2xl border border-[#D5B895]/10 bg-[#211D18]/80 p-6 transition-all duration-300 hover:border-[#D96535]/35 hover:shadow-[0_10px_35px_rgba(217,101,53,0.06)]">
-                            <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#D96535]">
+                        <div className="group rounded-2xl border border-[#AAB7C8]/10 bg-[#0D1C30]/80 p-6 transition-all duration-300 hover:border-[#FF873F]/35 hover:shadow-[0_10px_35px_rgba(217,101,53,0.06)]">
+                            <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#FF873F]">
                                 {text.email}
                             </p>
 
                             <a
                                 href="mailto:amalmansourdev@gmail.com"
-                                className="mt-3 block break-all text-sm text-[#F4EBDD] transition-colors hover:text-[#D5B895]"
+                                className="mt-3 block break-all text-sm text-[#F5F7FB] transition-colors hover:text-[#AAB7C8]"
                             >
                                 amalmansourdev@gmail.com
                             </a>
                         </div>
 
-                        <div className="rounded-2xl border border-[#D5B895]/10 bg-[#211D18]/80 p-6 transition-all duration-300 hover:border-[#D96535]/35">
-                            <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#D96535]">
+                        <div className="rounded-2xl border border-[#AAB7C8]/10 bg-[#0D1C30]/80 p-6 transition-all duration-300 hover:border-[#FF873F]/35">
+                            <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#FF873F]">
                                 {text.connect}
                             </p>
 
@@ -159,7 +159,7 @@ function Contact() {
                                     href="https://github.com/AmalMansour19"
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="rounded-full border border-[#D5B895]/15 px-4 py-2 text-xs text-[#D5B895] transition-all hover:border-[#D96535]/50 hover:bg-[#D96535]/[0.08] hover:text-[#F4EBDD]"
+                                    className="rounded-full border border-[#AAB7C8]/15 px-4 py-2 text-xs text-[#AAB7C8] transition-all hover:border-[#FF873F]/50 hover:bg-[#FF873F]/[0.08] hover:text-[#F5F7FB]"
                                 >
                                     GitHub ↗
                                 </a>
@@ -168,31 +168,31 @@ function Contact() {
                                     href="https://www.linkedin.com/in/amalmansour20/"
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="rounded-full border border-[#D5B895]/15 px-4 py-2 text-xs text-[#D5B895] transition-all hover:border-[#D96535]/50 hover:bg-[#D96535]/[0.08] hover:text-[#F4EBDD]"
+                                    className="rounded-full border border-[#AAB7C8]/15 px-4 py-2 text-xs text-[#AAB7C8] transition-all hover:border-[#FF873F]/50 hover:bg-[#FF873F]/[0.08] hover:text-[#F5F7FB]"
                                 >
                                     LinkedIn ↗
                                 </a>
                             </div>
                         </div>
 
-                        <div className="relative overflow-hidden rounded-2xl border border-[#D96535]/20 bg-[#D96535]/[0.05] p-6">
+                        <div className="relative overflow-hidden rounded-2xl border border-[#FF873F]/20 bg-[#FF873F]/[0.05] p-6">
                             <div
                                 aria-hidden="true"
-                                className="absolute -right-10 -top-10 h-32 w-32 rounded-full bg-[#D96535]/10 blur-[50px]"
+                                className="absolute -right-10 -top-10 h-32 w-32 rounded-full bg-[#FF873F]/10 blur-[50px]"
                             />
 
                             <div className="relative flex items-center gap-3">
                                 <span className="relative flex h-3 w-3">
-                                    <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#D96535]/50" />
-                                    <span className="relative inline-flex h-3 w-3 rounded-full bg-[#D96535]" />
+                                    <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#FF873F]/50" />
+                                    <span className="relative inline-flex h-3 w-3 rounded-full bg-[#FF873F]" />
                                 </span>
 
-                                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#D5B895]">
+                                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#AAB7C8]">
                                     {text.availability}
                                 </p>
                             </div>
 
-                            <p className="relative mt-4 text-sm leading-7 text-[#B6A99A]">
+                            <p className="relative mt-4 text-sm leading-7 text-[#9AA8BA]">
                                 {text.availabilityText}
                             </p>
                         </div>
@@ -202,14 +202,14 @@ function Contact() {
                     <form
                         ref={formRef}
                         onSubmit={handleSubmit}
-                        className="rounded-2xl border border-[#D5B895]/10 bg-[#211D18]/70 p-5 sm:p-7 lg:p-8"
+                        className="rounded-2xl border border-[#AAB7C8]/10 bg-[#0D1C30]/70 p-5 sm:p-7 lg:p-8"
                     >
                         <div className="mb-7">
-                            <h3 className="text-xl font-semibold text-[#F4EBDD]">
+                            <h3 className="text-xl font-semibold text-[#F5F7FB]">
                                 {isArabic ? "احكيلي عن فكرتك" : "Tell me about your idea"}
                             </h3>
 
-                            <p className="mt-2 text-xs leading-6 text-[#B6A99A]">
+                            <p className="mt-2 text-xs leading-6 text-[#9AA8BA]">
                                 {isArabic
                                     ? "املأ البيانات دي وهرد عليك في أقرب وقت."
                                     : "Fill in the details below and I'll get back to you."}
@@ -248,7 +248,7 @@ function Contact() {
                                     isArabic ? "text-right" : "text-left"
                                 }`}
                             >
-                                <option value="" disabled className="bg-[#211D18]">
+                                <option value="" disabled className="bg-[#0D1C30]">
                                     {text.servicePlaceholder}
                                 </option>
 
@@ -256,7 +256,7 @@ function Contact() {
                                     <option
                                         key={value}
                                         value={value}
-                                        className="bg-[#211D18]"
+                                        className="bg-[#0D1C30]"
                                     >
                                         {label}
                                     </option>
@@ -289,7 +289,7 @@ function Contact() {
                         <button
                             type="submit"
                             disabled={status === "sending"}
-                            className="group mt-5 inline-flex w-full items-center justify-center gap-3 rounded-xl bg-[#D96535] px-6 py-4 text-sm font-semibold text-[#171411] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#E77B4E] hover:shadow-[0_8px_30px_rgba(217,101,53,0.18)] disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
+                            className="group mt-5 inline-flex w-full items-center justify-center gap-3 rounded-xl bg-[#FF873F] px-6 py-4 text-sm font-semibold text-[#07111F] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#FF9B5E] hover:shadow-[0_8px_30px_rgba(217,101,53,0.18)] disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
                         >
                             {status === "sending"
                                 ? text.sending
@@ -308,7 +308,7 @@ function Contact() {
                         </button>
 
                         {status === "success" && (
-                            <p role="status" className="mt-4 text-sm text-[#D5B895]">
+                            <p role="status" className="mt-4 text-sm text-[#AAB7C8]">
                                 {text.success}
                             </p>
                         )}
